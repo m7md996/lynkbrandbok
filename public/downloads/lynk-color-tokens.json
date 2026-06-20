@@ -1,0 +1,46 @@
+{
+  "brand": "LYNK",
+  "version": "1.0",
+  "palette": [
+    {
+      "name": "Lynk Lime",
+      "hex": "#C6F542",
+      "oklch": "oklch(0.91 0.23 125)",
+      "usage": "Primary accent, action points, active states, key visual elements."
+    },
+    {
+      "name": "Void Black",
+      "hex": "#0A0A0A",
+      "oklch": "oklch(0.145 0 0)",
+      "usage": "Primary background, dominant layout base."
+    },
+    {
+      "name": "Carbon",
+      "hex": "#1C1C1C",
+      "oklch": "oklch(0.185 0 0)",
+      "usage": "Secondary background, UI card surfaces."
+    },
+    {
+      "name": "Graphite",
+      "hex": "#2B2B2B",
+      "oklch": "oklch(0.225 0 0)",
+      "usage": "Structural lines, dividers, secondary surfaces."
+    },
+    {
+      "name": "Ash",
+      "hex": "#A1A1A1",
+      "oklch": "oklch(0.65 0 0)",
+      "usage": "Muted text, labels, placeholder states."
+    },
+    {
+      "name": "Paper White",
+      "hex": "#F7F7F7",
+      "oklch": "oklch(0.97 0 0)",
+      "usage": "Primary typography, headers, icons."
+    }
+  ],
+  "rules": {
+    "ratio": "70% Void Black / Carbon, 25% Ash / Paper White, 5% Lynk Lime",
+    "accessibility": "Lime on black meets AAA standard. Never use lime on white."
+  }
+}

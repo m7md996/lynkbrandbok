@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.275 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 400 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(LYNK Stationery Templates Spec) Tj
+/F1 12 Tf
+0 -40 Td
+(1. Business Cards: 85mm x 55mm, Void Black background, Lime logo.) Tj
+0 -20 Td
+(   Fonts: Space Grotesk Bold (18pt) for name, DM Sans Regular (9pt) for role.) Tj
+0 -30 Td
+(2. Letterhead: A4 (210mm x 297mm), 20mm margins, header left-aligned.) Tj
+0 -20 Td
+(   Includes primary logo lockup in top-left, page number in footer.) Tj
+0 -30 Td
+(3. Packaging Label: 100mm x 150mm, Lynk Lime background, bold Void Black text.) Tj
+0 -20 Td
+(   Oversized route details, large tracking QR code box.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000000693 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+779
+%%EOF

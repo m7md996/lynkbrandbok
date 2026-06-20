@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LYNK — Corporate Letterhead Template</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --lime: #C6F542;
+      --void-black: #0A0A0A;
+      --carbon: #1C1C1C;
+      --graphite: #2B2B2B;
+      --ash: #A1A1A1;
+      --paper-white: #F7F7F7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--paper-white);
+      color: var(--void-black);
+      line-height: 1.6;
+      padding: 40px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* A4 Sheet Styles */
+    .letterhead {
+      width: 210mm;
+      height: 297mm;
+      background-color: #FFFFFF;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 24mm 20mm 20mm 20mm; /* Clean corporate margins */
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Header section */
+    .header {
+      display: flex;
+      justify-content: justify;
+      align-items: flex-start;
+      border-bottom: 2px solid var(--void-black);
+      padding-bottom: 8mm;
+      margin-bottom: 12mm;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      color: var(--lime);
+    }
+
+    .logo-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: var(--void-black);
+    }
+
+    .logo-registered {
+      color: var(--lime);
+      font-size: 14px;
+      vertical-align: super;
+    }
+
+    .header-metadata {
+      text-align: right;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--ash);
+    }
+
+    .header-metadata strong {
+      color: var(--void-black);
+    }
+
+    /* Content Area */
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .recipient-info {
+      margin-bottom: 10mm;
+      font-size: 13px;
+    }
+
+    .recipient-info p {
+      margin-bottom: 2px;
+    }
+
+    .recipient-title {
+      font-weight: bold;
+      color: var(--void-black);
+    }
+
+    .letter-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--ash);
+      margin-bottom: 8mm;
+    }
+
+    .letter-subject {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--void-black);
+      margin-bottom: 6mm;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+    }
+
+    .letter-body {
+      font-size: 14px;
+      color: #333333;
+      text-align: justify;
+    }
+
+    .letter-body p {
+      margin-bottom: 4mm;
+    }
+
+    .letter-signoff {
+      margin-top: 10mm;
+      font-size: 14px;
+    }
+
+    .signature-space {
+      height: 15mm;
+    }
+
+    .sender-name {
+      font-weight: bold;
+      color: var(--void-black);
+    }
+
+    .sender-role {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--ash);
+    }
+
+    /* Footer section */
+    .footer {
+      border-top: 1px solid var(--graphite);
+      padding-top: 6mm;
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      color: var(--ash);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .footer-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+
+    .footer-manifesto {
+      color: var(--void-black);
+      font-weight: bold;
+      margin-bottom: 2px;
+    }
+
+    .footer-website {
+      color: var(--lime);
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* Controls for web preview */
+    .controls {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: var(--void-black);
+      border: 1px solid var(--graphite);
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      z-index: 100;
+      width: 220px;
+      color: #FFFFFF;
+    }
+
+    .controls h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--lime);
+    }
+
+    .controls p {
+      font-size: 11px;
+      color: var(--ash);
+      margin-bottom: 15px;
+    }
+
+    .btn-print {
+      display: block;
+      width: 100%;
+      background-color: var(--lime);
+      color: var(--void-black);
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 12px;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.2s;
+    }
+
+    .btn-print:hover {
+      background-color: #b3df36;
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background-color: #FFFFFF;
+        padding: 0;
+      }
+      .letterhead {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .controls {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Printable Web Controls -->
+  <div class="controls">
+    <h3>LYNK Template</h3>
+    <p>Corporate A4 Letterhead template. Customize content below and print directly.</p>
+    <button class="btn-print" onclick="window.print()">Print Letterhead</button>
+  </div>
+
+  <!-- Letterhead Document -->
+  <div class="letterhead">
+    
+    <div>
+      <!-- Header -->
+      <table style="width: 100%; border-bottom: 2px solid var(--void-black); padding-bottom: 15px; margin-bottom: 30px;">
+        <tr>
+          <td>
+            <div class="logo-container">
+              <!-- New Arrowhead Logo -->
+              <svg class="logo-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="#C6F542" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                  <path d="M15 15 L32 34" />
+                  <path d="M32 34 L51 13" />
+                  <path d="M51 13 L41 13 M51 13 L51 23" />
+                  <path d="M32 34 L32 51" />
+                </g>
+                <circle cx="32" cy="34" r="5.5" fill="#C6F542" />
+              </svg>
+              <span class="logo-text">LYNK<span class="logo-registered">®</span></span>
+            </div>
+          </td>
+          <td style="text-align: right; vertical-align: top;">
+            <div class="header-metadata">
+              Ref: <strong>LYNK-HQ-2026-004</strong><br>
+              Dept: <strong>Operations</strong>
+            </div>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Recipient -->
+      <div class="recipient-info">
+        <p class="recipient-title" contenteditable="true">Recipient Name / Company Ltd.</p>
+        <p contenteditable="true">100 Logistics Plaza, Suite 400</p>
+        <p contenteditable="true">New York, NY 10001</p>
+      </div>
+
+      <!-- Date -->
+      <div class="letter-date" contenteditable="true">
+        Date: June 18, 2026
+      </div>
+
+      <!-- Subject -->
+      <div class="letter-subject" contenteditable="true">
+        Subject: LYNK Network Infrastructure Expansion & Tokenization
+      </div>
+
+      <!-- Letter Body -->
+      <div class="letter-body">
+        <p contenteditable="true">Dear Partner,</p>
+        <p contenteditable="true">
+          We are pleased to communicate the next phase of LYNK's fleet expansion. Starting this quarter, we are upgrading our last-mile transit routing telemetry. Through interlocked scheduling and physical hub integration, we are shrinking transit delay margins by 12% across our urban hubs.
+        </p>
+        <p contenteditable="true">
+          Our updated branding guidelines reflect this shift towards rapid, synchronized connectivity. The arrowhead structure in our primary logomark symbolises this momentum. We request all routing materials, vehicle graphics, and digital interfaces to be migrated to the new assets package enclosed with this guidelines portal.
+        </p>
+        <p contenteditable="true">
+          Thank you for your ongoing partnership as we continue to link the last mile.
+        </p>
+      </div>
+
+      <!-- Signoff -->
+      <div class="letter-signoff">
+        <p contenteditable="true">Sincerely,</p>
+        <div class="signature-space"></div>
+        <p class="sender-name" contenteditable="true">Sara Idris</p>
+        <p class="sender-role" contenteditable="true">Network Operations Lead</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-left">
+        <div class="footer-manifesto">LYNK • Link The Last Mile</div>
+        <div>12 Tech District, Transit Building Floor 4, NY</div>
+      </div>
+      <div class="footer-right">
+        <div>Email: <span contenteditable="true">contact@lynk.delivery</span></div>
+        <div>Web: <a class="footer-website" href="https://lynk.delivery" target="_blank">lynk.delivery</a></div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
